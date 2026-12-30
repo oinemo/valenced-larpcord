@@ -12,13 +12,13 @@
       ],
       "icon": "BadgeIcon",
       "channels": {
-        "latest": "1.0.4"
+        "latest": "1.0.5"
       },
       "versions": {
-        "1.0.4": {
-          "url": "https://oinemo.github.io/valenced-larpcord/sp5y.larpcord@1.0.4.zip",
-          "sha256": "22ed0be715f1145cffba3887b875879a645547acb93d47b7bed4dfce81d55205",
-          "size": 25491,
+        "1.0.5": {
+          "url": "https://oinemo.github.io/valenced-larpcord/sp5y.larpcord@1.0.5.zip",
+          "sha256": "16781b738ca361aac8ca431548ee180289ec9424148652b2fe2a66c7a86b3459",
+          "size": 28739,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
